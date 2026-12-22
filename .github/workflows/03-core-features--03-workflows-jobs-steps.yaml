@@ -1,7 +1,6 @@
 name: Workflows, Jobs, and Steps
 
-on:
-  workflow_dispatch:
+on: ["push", "pull_request"]
 jobs:
   job-1:
     runs-on: ubuntu-24.04
