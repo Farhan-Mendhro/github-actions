@@ -1,6 +1,6 @@
 name: Step Types
 
-on: push
+on: ["push", "pull_request"]
 
 jobs:
   say-hello-inline-bash:
